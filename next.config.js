@@ -5,6 +5,19 @@ const nextConfig = {
   outputFileTracingRoot: __dirname,
   async redirects() {
     return [
+      // The quiz moved to alistairwebster.com (Nov 2026). Query strings (answers,
+      // results, campaign tags) carry across. Temporary (307) so it can be
+      // rolled back without browsers caching it; make permanent once settled.
+      {
+        source: '/speaker-quiz',
+        destination: 'https://alistairwebster.com/speaker-quiz',
+        permanent: false,
+      },
+      {
+        source: '/speaker-quiz/:path*',
+        destination: 'https://alistairwebster.com/speaker-quiz/:path*',
+        permanent: false,
+      },
       {
         source: '/performers',
         destination: '/comedians',

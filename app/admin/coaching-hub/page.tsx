@@ -6,7 +6,6 @@ import { useRouter } from 'next/navigation';
 import type { QuizResponse } from '@/lib/supabase';
 import AddContactForm from '@/components/AddContactForm';
 import SessionHistoryModal from '@/components/SessionHistoryModal';
-import EmailPreviewModal from '@/components/EmailPreviewModal';
 
 export default function CoachingHub() {
   const { data: session, status } = useSession();
@@ -20,7 +19,6 @@ export default function CoachingHub() {
   const [editingCell, setEditingCell] = useState<{contactId: string, field: string} | null>(null);
   const [showAddForm, setShowAddForm] = useState(false);
   const [selectedContact, setSelectedContact] = useState<QuizResponse | null>(null);
-  const [emailPreviewContact, setEmailPreviewContact] = useState<QuizResponse | null>(null);
   const [localValues, setLocalValues] = useState<{[key: string]: string}>({});
   const [updateTimeouts, setUpdateTimeouts] = useState<{[key: string]: NodeJS.Timeout}>({});
   const [selectedContacts, setSelectedContacts] = useState<Set<string>>(new Set());
@@ -525,13 +523,6 @@ export default function CoachingHub() {
                         <span className={`inline-flex items-center px-2 py-1 rounded-full text-xs font-medium ${getEmailStatusBadgeColor(contact.email_status)}`}>
                           {contact.email_status || 'pending'}
                         </span>
-                        <button
-                          onClick={() => setEmailPreviewContact(contact)}
-                          className="text-indigo-600 hover:text-indigo-800 text-xs font-medium"
-                          title="View email details"
-                        >
-                          View
-                        </button>
                       </div>
                     </td>
                     <td className="px-4 py-4 max-w-xs">
@@ -602,17 +593,6 @@ export default function CoachingHub() {
           <SessionHistoryModal
             contact={selectedContact}
             onClose={() => setSelectedContact(null)}
-          />
-        )}
-
-        {/* Email Preview Modal */}
-        {emailPreviewContact && (
-          <EmailPreviewModal
-            contactId={emailPreviewContact.id!}
-            contactName={emailPreviewContact.first_name}
-            contactEmail={emailPreviewContact.email}
-            onClose={() => setEmailPreviewContact(null)}
-            onEmailStatusChange={fetchContacts}
           />
         )}
       </div>
