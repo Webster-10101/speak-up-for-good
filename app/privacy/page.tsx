@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   },
 }
 
-const LAST_UPDATED = '13 June 2026'
+const LAST_UPDATED = '4 December 2026'
 
 export default function PrivacyPage() {
   return (
@@ -37,10 +37,10 @@ export default function PrivacyPage() {
               you have over it. We&apos;ve tried to write it plainly rather than
               in legalese. If anything is unclear, email{' '}
               <a
-                href="mailto:hello@speakupforgood.com"
+                href="mailto:hello@alistairwebster.com"
                 className="text-blue-600 hover:text-blue-700 underline"
               >
-                hello@speakupforgood.com
+                hello@alistairwebster.com
               </a>{' '}
               and we&apos;ll explain.
             </p>
@@ -73,10 +73,10 @@ export default function PrivacyPage() {
               controller&rdquo; for the information described here. You can reach
               us at{' '}
               <a
-                href="mailto:hello@speakupforgood.com"
+                href="mailto:hello@alistairwebster.com"
                 className="text-blue-600 hover:text-blue-700 underline"
               >
-                hello@speakupforgood.com
+                hello@alistairwebster.com
               </a>
               .
             </p>
@@ -240,10 +240,10 @@ export default function PrivacyPage() {
             <p className="mt-4">
               To exercise any of these, email{' '}
               <a
-                href="mailto:hello@speakupforgood.com"
+                href="mailto:hello@alistairwebster.com"
                 className="text-blue-600 hover:text-blue-700 underline"
               >
-                hello@speakupforgood.com
+                hello@alistairwebster.com
               </a>
               . If you&apos;re not happy with how we&apos;ve handled your data,
               you can complain to the UK Information Commissioner&apos;s Office

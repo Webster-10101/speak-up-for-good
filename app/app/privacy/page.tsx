@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   },
 }
 
-const LAST_UPDATED = '7 July 2026'
+const LAST_UPDATED = '2 December 2026'
 
 export default function AppPrivacyPage() {
   return (
@@ -75,7 +75,7 @@ export default function AppPrivacyPage() {
             <ol className="list-decimal pl-6 space-y-3">
               <li>
                 <strong>Recording.</strong> Audio is captured on your device.
-                Recordings are capped at around 60 seconds.
+                Recordings are capped at around two minutes.
               </li>
               <li>
                 <strong>Transcription.</strong> The audio is sent to
@@ -223,10 +223,10 @@ export default function AppPrivacyPage() {
                 the app (Settings → Delete account). Or, if you prefer, email
                 us at{' '}
                 <a
-                  href="mailto:hello@speakupforgood.com"
+                  href="mailto:hello@alistairwebster.com"
                   className="text-blue-600 hover:text-blue-700 underline"
                 >
-                  hello@speakupforgood.com
+                  hello@alistairwebster.com
                 </a>{' '}
                 and we&apos;ll do it promptly.
               </li>
@@ -246,10 +246,10 @@ export default function AppPrivacyPage() {
               data-protection law, you have the right to access, correct,
               export, or delete your personal data. Email{' '}
               <a
-                href="mailto:hello@speakupforgood.com"
+                href="mailto:hello@alistairwebster.com"
                 className="text-blue-600 hover:text-blue-700 underline"
               >
-                hello@speakupforgood.com
+                hello@alistairwebster.com
               </a>{' '}
               and we&apos;ll sort it. You also have the right to complain to
               your data-protection authority (in the UK, the ICO).
@@ -283,10 +283,10 @@ export default function AppPrivacyPage() {
               Alistair Webster — Speak Up For Good
               <br />
               <a
-                href="mailto:hello@speakupforgood.com"
+                href="mailto:hello@alistairwebster.com"
                 className="text-blue-600 hover:text-blue-700 underline font-semibold"
               >
-                hello@speakupforgood.com
+                hello@alistairwebster.com
               </a>
             </p>
           </section>
