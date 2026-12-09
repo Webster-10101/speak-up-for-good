@@ -6,7 +6,7 @@ import Footer from '@/components/Footer'
 export const metadata: Metadata = {
   title: 'Support | Speak Up For Good',
   description:
-    'Support for the Speak Up: Speaking Coach app — questions, problems, and feedback all go to hello@speakupforgood.com.',
+    'Support for the Speak Up: Speaking Coach app — questions, problems, and feedback all go to hello@alistairwebster.com.',
   alternates: {
     canonical: 'https://speakupforgood.com/support',
   },
@@ -31,10 +31,10 @@ export default function SupportPage() {
             <p>
               Questions, problems, or feedback about the Speak Up app? Email{' '}
               <a
-                href="mailto:hello@speakupforgood.com"
+                href="mailto:hello@alistairwebster.com"
                 className="text-blue-600 hover:text-blue-700 underline font-semibold"
               >
-                hello@speakupforgood.com
+                hello@alistairwebster.com
               </a>
               . I&apos;m Alistair, the person who makes the app — I read
               everything and reply personally.
@@ -76,10 +76,10 @@ export default function SupportPage() {
                   delete your whole account and everything in it, use Settings
                   → Delete account in the app, or email{' '}
                   <a
-                    href="mailto:hello@speakupforgood.com"
+                    href="mailto:hello@alistairwebster.com"
                     className="text-blue-600 hover:text-blue-700 underline"
                   >
-                    hello@speakupforgood.com
+                    hello@alistairwebster.com
                   </a>{' '}
                   and I&apos;ll sort it promptly.
                 </p>
